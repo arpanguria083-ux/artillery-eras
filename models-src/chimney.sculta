@@ -1,0 +1,5 @@
+# Chimney — centre origin, 0.7 x 0.7 x 1.7
+piece = box(0.7,0.7,1.7)
+  | add(box(0.88,0.88,0.16,at=(0,0,0.88)))
+  | cut(box(0.42,0.42,0.5,at=(0,0,0.85)))
+  | mat("brick_dark",color=(0.55,0.28,0.20),roughness=0.95)

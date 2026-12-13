@@ -1,0 +1,5 @@
+# Steel beam — centre origin, 4 long
+piece = box(4.0,0.35,0.45)
+  | add(box(4.0,0.5,0.12,at=(0,0,0.24)))
+  | add(box(4.0,0.5,0.12,at=(0,0,-0.24)))
+  | mat("steel",color=(0.42,0.47,0.55),metallic=0.85,roughness=0.4)

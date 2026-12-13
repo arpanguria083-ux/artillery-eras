@@ -1,0 +1,11 @@
+# Glass curtain panel with frame — centre origin, 4 x 3 x 0.14
+piece = box(3.9,0.08,2.9)
+  | mat("curtain_glass",color=(0.42,0.66,0.82),metallic=0.75,roughness=0.12,alpha=0.55)
+frame = box(4.0,0.16,0.14,at=(0,0,1.43))
+  | add(box(4.0,0.16,0.14,at=(0,0,-1.43)))
+  | add(box(0.14,0.16,3.0,at=(-1.93,0,0)))
+  | add(box(0.14,0.16,3.0,at=(1.93,0,0)))
+  | add(box(0.1,0.14,2.9,at=(-0.65,0,0)))
+  | add(box(0.1,0.14,2.9,at=(0.65,0,0)))
+  | add(box(3.9,0.14,0.1,at=(0,0,0)))
+  | mat("frame_metal",color=(0.30,0.33,0.38),metallic=0.85,roughness=0.35)

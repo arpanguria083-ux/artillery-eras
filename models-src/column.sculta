@@ -1,0 +1,5 @@
+# Column — centre origin, 0.45 x 0.45 x 3
+piece = box(0.45,0.45,3.0)
+  | add(box(0.62,0.62,0.22,at=(0,0,1.4)))
+  | add(box(0.62,0.62,0.22,at=(0,0,-1.4)))
+  | mat("concrete",color=(0.70,0.69,0.66),roughness=0.95)

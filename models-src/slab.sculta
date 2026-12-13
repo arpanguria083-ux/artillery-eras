@@ -1,0 +1,4 @@
+# Floor slab — centre origin, 4.3 x 4.3 x 0.3
+piece = box(4.3,4.3,0.3)
+  | add(box(4.36,4.36,0.1,at=(0,0,-0.16)))
+  | mat("concrete_light",color=(0.76,0.75,0.72),roughness=0.95)

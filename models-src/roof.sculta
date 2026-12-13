@@ -1,0 +1,5 @@
+# Roof prism — centre origin, 4.7 wide, 4.7 deep, 1.9 tall, ridge along Y (sculta)
+piece = extrude2d([(-2.35,-0.95),(2.35,-0.95),(0,0.95)],-2.35,2.35)
+  | rot(90,0,0)
+  | add(box(0.24,4.8,0.24,at=(0,0,1.0)))
+  | mat("terracotta",color=(0.64,0.34,0.21),roughness=0.9)

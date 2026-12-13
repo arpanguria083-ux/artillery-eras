@@ -1,0 +1,13 @@
+# Windmill blades — hub origin, rotor plane is Y-Z (faces -X/+X), r4.1
+blades = box(0.1,0.72,3.9,at=(0,0,2.05))
+  | add(box(0.1,0.72,3.9,at=(0,0,-2.05)))
+  | add(box(0.1,3.9,0.72,at=(0,2.05,0)))
+  | add(box(0.1,3.9,0.72,at=(0,-2.05,0)))
+  | add(box(0.14,0.24,4.05,at=(0,0.42,2.02)))
+  | add(box(0.14,0.24,4.05,at=(0,-0.42,-2.02)))
+  | add(box(0.14,4.05,0.24,at=(0,2.02,-0.42)))
+  | add(box(0.14,4.05,0.24,at=(0,-2.02,0.42)))
+  | mat("windmill_sails",color=(0.94,0.9,0.8),roughness=0.9)
+hub = sphere(0.42,segs=12,at=(0,0,0))
+  | add(cyl(0.18,0.8,axis=x,at=(0.25,0,0)))
+  | mat("windmill_hub",color=(0.42,0.3,0.18),roughness=0.85)

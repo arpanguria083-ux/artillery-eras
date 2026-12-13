@@ -1,0 +1,11 @@
+# Brick wall panel with 2 windows — centre origin, 4 wide x 3 tall x 0.25
+piece = box(4.0,0.25,3.0)
+  | cut(box(1.0,0.5,1.5,at=(-1.05,0,0.25)))
+  | cut(box(1.0,0.5,1.5,at=(1.05,0,0.25)))
+  | add(box(4.06,0.32,0.18,at=(0,0,1.42)))
+  | add(box(1.2,0.36,0.12,at=(-1.05,0,-0.56)))
+  | add(box(1.2,0.36,0.12,at=(1.05,0,-0.56)))
+  | mat("brick",color=(0.62,0.31,0.22),roughness=0.92)
+glass = box(0.96,0.06,1.46,at=(-1.05,0,0.25))
+  | add(box(0.96,0.06,1.46,at=(1.05,0,0.25)))
+  | mat("window_glass",color=(0.5,0.68,0.8),metallic=0.6,roughness=0.2,alpha=0.65)

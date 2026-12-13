@@ -1,0 +1,7 @@
+# Concrete wall panel — centre origin, 4 x 3 x 0.25
+piece = box(4.0,0.25,3.0)
+  | add(box(4.06,0.32,0.18,at=(0,0,1.42)))
+  | add(box(4.02,0.3,0.3,at=(0,0,-1.36)))
+  | cut(box(3.9,0.1,0.06,at=(0,0.14,0.5)))
+  | cut(box(3.9,0.1,0.06,at=(0,-0.14,0.5)))
+  | mat("concrete",color=(0.71,0.70,0.67),roughness=0.95)

@@ -1,0 +1,7 @@
+# Pine tree — ground origin, ~7.5 tall
+trunk = cone(0.3,0.16,1.9,segs=10,at=(0,0,0.95))
+  | mat("bark",color=(0.34,0.24,0.15),roughness=0.95)
+canopy = cone(1.85,0.5,2.9,segs=12,at=(0,0,3.1))
+  | add(cone(1.4,0.35,2.6,segs=12,at=(0,0,4.85)))
+  | add(cone(0.95,0.08,2.3,segs=12,at=(0,0,6.45)))
+  | mat("canopy",color=(0.16,0.36,0.26),roughness=0.95)

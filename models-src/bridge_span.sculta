@@ -1,0 +1,9 @@
+# Bridge deck span — centre origin, deck runs X, 7.2 long x 5.6 wide
+deck = box(7.2,5.6,0.55,at=(0,0,0))
+  | add(box(7.2,0.5,0.12,at=(0,0,0.34)))
+  | mat("bridge_deck",color=(0.42,0.42,0.44),roughness=0.9)
+rails = box(7.2,0.18,0.85,at=(0,2.68,0.72))
+  | add(box(7.2,0.18,0.85,at=(0,-2.68,0.72)))
+  | add(box(7.2,0.3,0.16,at=(0,2.68,1.2)))
+  | add(box(7.2,0.3,0.16,at=(0,-2.68,1.2)))
+  | mat("bridge_rail",color=(0.62,0.3,0.2),metallic=0.45,roughness=0.55)

@@ -1,0 +1,7 @@
+# Streetlight — ground origin, arm reaches +X, 5.6 tall
+pole = cyl(0.09,5.4,segs=10,axis=z,at=(0,0,2.7))
+  | add(cyl(0.24,0.5,segs=10,axis=z,at=(0,0,0.25)))
+  | add(box(1.9,0.12,0.12,at=(0.9,0,5.42)))
+  | mat("lamp_pole",color=(0.3,0.33,0.36),metallic=0.65,roughness=0.45)
+lamp = box(0.85,0.34,0.2,at=(1.78,0,5.38))
+  | mat("lamp_head",color=(0.95,0.85,0.55),metallic=0.2,roughness=0.4,emissive=(0.85,0.66,0.3))

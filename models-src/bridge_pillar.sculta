@@ -1,0 +1,6 @@
+# Bridge pillar — ground origin, twin columns, 3.6 tall
+pillar = cyl(0.62,3.6,segs=12,axis=z,at=(0,1.7,1.8))
+  | add(cyl(0.62,3.6,segs=12,axis=z,at=(0,-1.7,1.8)))
+  | add(box(1.5,5.2,0.65,at=(0,0,3.45)))
+  | add(box(2.2,5.6,0.55,at=(0,0,0.28)))
+  | mat("bridge_pillar",color=(0.68,0.66,0.6),roughness=0.9)
